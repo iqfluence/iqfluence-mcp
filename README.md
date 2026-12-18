@@ -4,6 +4,8 @@
 
 <h1 align="center">IQFluence MCP</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-iqfluence-iqfluence-mcp-6efabc91/badge.svg)](https://www.tensorblock.co/mcp/servers/github-iqfluence-iqfluence-mcp-6efabc91)
+
 <p align="center">
   Search 455M+ Instagram, TikTok and YouTube creators and analyze influencers from your AI assistant.
 </p>
